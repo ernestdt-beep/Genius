@@ -1,0 +1,12 @@
+{
+  "name": "genius-lead-matcher",
+  "version": "1.0.0",
+  "description": "Lead intake and matching tool for private assistant, consultant, and outsourcing opportunities",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
