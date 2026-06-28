@@ -1,0 +1,8 @@
+[build]
+builder = "NIXPACKS"
+buildCommand = "cd my-app && npm install"
+
+[deploy]
+startCommand = "cd my-app && npm start"
+healthcheckPath = "/"
+restartPolicyType = "ON_FAILURE"
